@@ -1,2 +1,2 @@
 Welcome to the Jyaane.github.io wiki!
-[Home](Jyaane.github.io)
+[Home](https://Jyaane.github.io)
